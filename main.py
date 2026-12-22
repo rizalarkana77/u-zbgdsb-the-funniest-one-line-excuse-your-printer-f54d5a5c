@@ -22,7 +22,7 @@ import os
 import sys
 from typing import NamedTuple
 
-CHAR_LIMIT = 160
+CHAR_LIMIT = 160  # competition gate: one line, at most 160 characters
 
 
 class Confession(NamedTuple):
